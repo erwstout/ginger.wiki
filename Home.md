@@ -1,1 +1,1 @@
-Here you'll find all the documentation on how to get up and running with Ginger.
+The Ginger documentation has moved to https://gingergrid.com
